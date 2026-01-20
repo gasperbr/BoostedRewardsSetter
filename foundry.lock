@@ -1,0 +1,14 @@
+{
+  "lib/evm-contracts": {
+    "tag": {
+      "name": "v3.0.2",
+      "rev": "81c2c2642afe321e7f5d7de70f8b3be18f6f80b3"
+    }
+  },
+  "lib/forge-std": {
+    "tag": {
+      "name": "v1.14.0",
+      "rev": "1801b0541f4fda118a10798fd3486bb7051c5dd6"
+    }
+  }
+}

@@ -1,0 +1,3 @@
+forge-std/=lib/forge-std/src/
+solady/=lib/evm-contracts/lib/solady/src/
+evm-contracts/=lib/evm-contracts/
